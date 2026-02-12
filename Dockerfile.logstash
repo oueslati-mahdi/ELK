@@ -1,0 +1,6 @@
+FROM docker.elastic.co/logstash/logstash:7.16.2
+
+# Install the MongoDB input plugin
+RUN bin/logstash-plugin install logstash-input-mongodb
+
+# The rest is inherited from the base image
